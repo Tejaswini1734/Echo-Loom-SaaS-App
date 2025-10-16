@@ -6,7 +6,7 @@ const Page = () => {
     <div>
       <h1 className="text-2xl font-bold underline">Welcome to Echoloom!</h1>
       <Button>
-        Let's get Started!
+        Lets get Started!
       </Button>
     </div>
   )
